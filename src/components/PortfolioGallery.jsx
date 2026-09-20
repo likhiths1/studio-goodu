@@ -2,8 +2,6 @@ import Port1 from "../assets/images/portfolio/arthavilla.jpg";
 import Port2 from "../assets/images/portfolio/snobsalon.jpg";
 import Port3 from "../assets/images/portfolio/tyd.jpg";
 import Port4 from "../assets/images/portfolio/srigangaresidence.png";
-import Port6 from "../assets/images/portfolio/port6.jpeg";
-import Port7 from "../assets/images/portfolio/port7.jpeg";
 import Port8 from "../assets/images/portfolio/port8.jpeg";
 import Port9 from "../assets/images/portfolio/port9.png";
 
@@ -16,42 +14,35 @@ const portfolioData = [
     details: "VIEW PROJECT ⇾",
     link: "/portfolio/1",
   },
+
   {
     img: Port2,
     title: "Snob Salon",
     details: "VIEW PROJECT ⇾",
     link: "/portfolio/2",
   },
+
   {
     img: Port3,
     title: "TYD",
     details: "VIEW PROJECT ⇾",
     link: "/portfolio/3",
   },
+
   {
     img: Port4,
     title: "Sriganga Residence",
     details: "VIEW PROJECT ⇾",
     link: "/portfolio/4",
   },
-  {
-    img: Port6,
-    title: "Villa 43",
-    details: "VIEW PROJECT ⇾",
-    link: "/portfolio/8",
-  },
-  {
-    img: Port7,
-    title: "Villa 21",
-    details: "VIEW PROJECT ⇾",
-    link: "/portfolio/9",
-  },
+
   {
     img: Port8,
     title: "Antara Villa at Nandi",
     details: "VIEW PROJECT ⇾",
     link: "/portfolio/10",
   },
+
   {
     img: Port9,
     title: "Club Seven Gym",
@@ -116,16 +107,10 @@ export default function PortfolioGallery() {
             <PortfolioCard project={portfolioData[3]} />
           </div>
 
-          {/* Row 3 - Villa 43 & Villa 21 */}
+          {/* Row 3 */}
           <div className="flex flex-col md:flex-row gap-x-9 gap-y-8">
             <PortfolioCard project={portfolioData[4]} />
             <PortfolioCard project={portfolioData[5]} />
-          </div>
-
-          {/* Row 4 - Antara Villa & Club Seven Gym */}
-          <div className="flex flex-col md:flex-row gap-x-9 gap-y-8">
-            <PortfolioCard project={portfolioData[6]} />
-            <PortfolioCard project={portfolioData[7]} />
           </div>
 
         </div>

@@ -80,28 +80,6 @@ import maha9 from "../assets/images/portfoliodetail/home9.jpg";
 import maha10 from "../assets/images/portfoliodetail/home10.jpg";
 import mahacover from "../assets/images/portfoliodetail/226cover.jpg";
 
-import villa431 from "../assets/images/portfoliodetail/villa431.jpeg";
-import villa432 from "../assets/images/portfoliodetail/villa432.jpeg";
-import villa433 from "../assets/images/portfoliodetail/villa433.jpeg";
-import villa434 from "../assets/images/portfoliodetail/villa434.jpeg";
-import villa435 from "../assets/images/portfoliodetail/villa435.jpeg";
-import villa436 from "../assets/images/portfoliodetail/villa436.jpeg";
-import villa437 from "../assets/images/portfoliodetail/villa437.jpeg";
-import villa438 from "../assets/images/portfoliodetail/villa438.jpeg";
-import villa439 from "../assets/images/portfoliodetail/villa439.jpeg";
-import villa4310 from "../assets/images/portfoliodetail/villa4310.jpeg";
-
-import villa211 from "../assets/images/portfoliodetail/villa211.jpeg";
-import villa212 from "../assets/images/portfoliodetail/villa212.jpeg";
-import villa213 from "../assets/images/portfoliodetail/villa213.jpeg";
-import villa214 from "../assets/images/portfoliodetail/villa214.jpeg";
-import villa215 from "../assets/images/portfoliodetail/villa215.jpeg";
-import villa216 from "../assets/images/portfoliodetail/villa216.jpeg";
-import villa217 from "../assets/images/portfoliodetail/villa217.jpeg";
-import villa218 from "../assets/images/portfoliodetail/villa218.jpeg";
-import villa219 from "../assets/images/portfoliodetail/villa219.jpeg";
-import villa2110 from "../assets/images/portfoliodetail/villa2110.jpeg";
-
 import antara1 from "../assets/images/portfoliodetail/antara1.jpeg";
 import antara2 from "../assets/images/portfoliodetail/antara2.jpeg";
 import antara3 from "../assets/images/portfoliodetail/antara3.jpeg";
@@ -139,6 +117,7 @@ const PROJECTS = {
     hero: Hero2,
     serviceType: "Commercial Interior",
     features: "Reception Desk, Accent Lighting, Textured Walls",
+
     detailSections: [
       {
         heading: "Redefining Glamour with Grace",
@@ -146,6 +125,7 @@ const PROJECTS = {
           "Studio Goodu crafts a space where beauty and design mirror each other in quiet sophistication.",
         ],
       },
+
       {
         heading: "Elegance with Ease",
         paragraphs: [
@@ -153,6 +133,7 @@ const PROJECTS = {
         ],
       },
     ],
+
     imageGroups: [
       { images: [snob1, snob9], columns: 2 },
       { images: [snob3, snob4, snob5], columns: 3 },
@@ -162,54 +143,56 @@ const PROJECTS = {
   },
 
   "3": {
-  title: "TYD",
-  hero: Hero3,
-  serviceType: "Hospitality Architecture & Interior",
-  features: "Brick Cladding, Stucco Finishes, Terrazzo, Acoustic Treatments",
+    title: "TYD",
+    hero: Hero3,
+    serviceType: "Hospitality Architecture & Interior",
+    features: "Brick Cladding, Stucco Finishes, Terrazzo, Acoustic Treatments",
 
-  detailSections: [
-    {
-      heading: "The Subterranean Vault",
-      paragraphs: [
-        "TYD is an 18,000 sq ft hospitality architecture and interior project located in Bangalore, India. The space blends London Subway restobar aesthetics and old-century speakeasy dens using brick cladding, stucco finishes, and a 6\" raised wood and stone stage.",
-        "The layout features diverse zones, including a 50–80 pax dance floor, fine dining areas, a rooftop terrace for brunch, and informal outdoor organic seating.",
-        "Custom furniture integrates a unique touch of terrazzo, stone, and wooden table tops, beautifully complemented by upholstered wooden chairs, wicker, and bronze highlights.",
-        "Site challenges with existing fire services and a delicate PT slab (restricted to 1\" drilling to protect Cobiax cables) were resolved by strategically mapping services and applying a dark olive ceiling finish.",
-        "Due to nearby residences, extensive sound control (reducing levels from 130dB to 75dB) was achieved via glass wool wall treatments, acoustic panels, specialized glass, and fabric furniture."
-      ]
-    },
+    detailSections: [
+      {
+        heading: "The Subterranean Vault",
+        paragraphs: [
+          "TYD is an 18,000 sq ft hospitality architecture and interior project located in Bangalore, India. The space blends London Subway restobar aesthetics and old-century speakeasy dens using brick cladding, stucco finishes, and a 6\" raised wood and stone stage.",
+          "The layout features diverse zones, including a 50–80 pax dance floor, fine dining areas, a rooftop terrace for brunch, and informal outdoor organic seating.",
+          "Custom furniture integrates a unique touch of terrazzo, stone, and wooden table tops, beautifully complemented by upholstered wooden chairs, wicker, and bronze highlights.",
+          "Site challenges with existing fire services and a delicate PT slab (restricted to 1\" drilling to protect Cobiax cables) were resolved by strategically mapping services and applying a dark olive ceiling finish.",
+          "Due to nearby residences, extensive sound control (reducing levels from 130dB to 75dB) was achieved via glass wool wall treatments, acoustic panels, specialized glass, and fabric furniture.",
+        ],
+      },
 
-    {
-      heading: "Concept",
-      paragraphs: [
-        "\"THE URBAN CATACOMB\""
-      ]
-    },
+      {
+        heading: "Concept",
+        paragraphs: [
+          "\"THE URBAN CATACOMB\"",
+        ],
+      },
 
-    {
-      heading: "The Urban Catacomb",
-      paragraphs: [
-        "The design bridges the industrial nostalgia of London's historic subways with the intimate allure of a classic speakeasy.",
-        "The transition from raw, vaulted brickwork and stucco-finished tunnels opens up into diverse, texture-rich social landscapes, culminating in an airy rooftop retreat.",
-        "Honest structural adaptations are embraced rather than hidden, pairing rough-hewn stone and terrazzo against deep olive tones and acoustic fabric paneling to cultivate a protected, high-sensory escape."
-      ]
-    }
-  ],
+      {
+        heading: "The Urban Catacomb",
+        paragraphs: [
+          "The design bridges the industrial nostalgia of London's historic subways with the intimate allure of a classic speakeasy.",
+          "The transition from raw, vaulted brickwork and stucco-finished tunnels opens up into diverse, texture-rich social landscapes, culminating in an airy rooftop retreat.",
+          "Honest structural adaptations are embraced rather than hidden, pairing rough-hewn stone and terrazzo against deep olive tones and acoustic fabric paneling to cultivate a protected, high-sensory escape.",
+        ],
+      },
+    ],
 
-  imageGroups: [
-    { images: [tyd10, tyd2], columns: 2 },
-    { images: [tyd3, tyd4, tyd5], columns: 3 },
-    { images: [tyd6, tyd8], columns: 2 },
-    { images: [tyd1, tyd9, tyd7], columns: 3 }
-  ]
-},
+    imageGroups: [
+      { images: [tyd10, tyd2], columns: 2 },
+      { images: [tyd3, tyd4, tyd5], columns: 3 },
+      { images: [tyd6, tyd8], columns: 2 },
+      { images: [tyd1, tyd9, tyd7], columns: 3 },
+    ],
+  },
 
   "4": {
     title: "SRIGANGA RESIDENCE",
     hero: Hero4,
     serviceType: "Residential Interior",
     features: "Natural Stone, Wooden Flooring, Custom Carpentry",
+
     detailSections: [],
+
     imageGroups: [
       { images: [sree1, sree7], columns: 2 },
       { images: [sree3, sree4, sree5], columns: 3 },
@@ -222,6 +205,7 @@ const PROJECTS = {
     title: "THE RUNWAY RETREAT",
     hero: run2,
     detailSections: [],
+
     imageGroups: [
       { images: [run1, run2], columns: 2 },
       { images: [run3, run4, run5], columns: 3 },
@@ -234,6 +218,7 @@ const PROJECTS = {
     title: "JANKAL MARKETING OFFICE",
     hero: jankalhero,
     detailSections: [],
+
     imageGroups: [
       { images: [jankal1, jankal2], columns: 2 },
       { images: [jankal3, jankal4, jankal5], columns: 3 },
@@ -246,6 +231,7 @@ const PROJECTS = {
     title: "226 DUPLEX APARTMENT, MAHALAKSHMI LAYOUT",
     hero: mahacover,
     detailSections: [],
+
     imageGroups: [
       { images: [maha1, maha2], columns: 2 },
       { images: [maha3, maha4, maha5], columns: 3 },
@@ -254,72 +240,12 @@ const PROJECTS = {
     ],
   },
 
-  "8": {
-    title: "VILLA 43",
-    hero: villa431,
-    serviceType: "Residential Interior",
-    features: "Japandi, Biophilia, Curated Solitude",
-    detailSections: [
-      {
-        heading: "The Art of Japandi Fusion",
-        paragraphs: [
-          "Villa 43 is a 6,800 sq. ft. residential interior builder project located in Bangalore, India, executed under the direction of Fortius. The project introduces a sublime, Japandi-style fusion of Japanese minimalism and Scandinavian design, specifically showcased in the formal living area at Hygge.",
-          "The design philosophy seamlessly blurs the boundaries between indoor and outdoor areas by delicately integrating lush backyard gardens, courtyards, and flowing water features.",
-        ],
-      },
-      {
-        heading: "CONCEPT",
-        paragraphs: [
-          "INSIDE OUT",
-          "Merging Courtyard Biophilia with Residential Interiors.",
-          "The design concept is defined as a harmonious intersection of tranquil minimalism and functional comfort, specifically tailored for this project in Bangalore. This approach, centered on the Japandi fusion of Japanese and Scandinavian philosophies, prioritizes a palette of light wood, neutral tones, and subtle burnt-orange and olive accents to evoke warmth.",
-        ],
-      },
-    ],
-    imageGroups: [
-      { images: [villa431, villa437], columns: 2 },
-      { images: [villa433, villa434, villa435], columns: 3 },
-      { images: [villa436, villa432], columns: 2 },
-      { images: [villa438, villa439, villa4310], columns: 3 },
-    ],
-  },
-
-  "9": {
-    title: "VILLA 21",
-    hero: villa211,
-    serviceType: "Residential Interior",
-    features: "Natural Stone, Rustic Textures, British-inspired Details",
-    detailSections: [
-      {
-        heading: "The Art of Earthy Luxury",
-        paragraphs: [
-          "This is a 10,000 sq ft bespoke architectural masterpiece crafted in partnership with Embassy Boulevard. The design marks a dramatic transformation from a conventional layout into a curated, personalized luxury narrative.",
-          "An innovative entryway seamlessly transitions into an expansive dining area, setting a grand tone for the home. The interior features natural tandur flooring, rustic stonewalls, vintage arches, and distressed copperfinished doors.",
-          "On the top floor, the aesthetic evolves into a British-inspired lounge and bar area defined by elegant coffered ceilings. The experience extends outdoors into a lush, landscaped backyard complete with a private gazebo and a treehouse.",
-        ],
-      },
-      {
-        heading: "CONCEPT",
-        paragraphs: [
-          "THE URBAN CATACOMB",
-          "The project redefines conventional luxury by stripping away rigid, sterile finishes and replacing them with an earthy, texture-rich Bohemian narrative tailored to a laid-back lifestyle.",
-          "By blending raw, natural materials like limestone and stonewalls with structured British-inspired architectural elements, the design strikes a deliberate balance between rustic warmth and refined sophistication.",
-        ],
-      },
-    ],
-    imageGroups: [
-      { images: [villa211, villa217], columns: 2 },
-      { images: [villa213, villa214, villa215], columns: 3 },
-      { images: [villa216, villa212], columns: 2 },
-      { images: [villa218, villa219, villa2110], columns: 3 },
-    ],
-  },
-
   "10": {
     title: "ANTARA VILLA AT NANDI",
     hero: antara1,
     serviceType: "Residential Architecture",
     features: "Natural Stone, Limewash, Biophilic Design",
+
     detailSections: [
       {
         heading: "Tropical Monolith",
@@ -329,6 +255,7 @@ const PROJECTS = {
           "Upper floor curves guide occupants to tropical bedrooms, leading up to a dark-toned entertainment suite. Finally, the open terrace floor transforms the retreat, allowing the hills' scenic views to become the design's ultimate defining element.",
         ],
       },
+
       {
         heading: "CONCEPT",
         paragraphs: [
@@ -338,6 +265,7 @@ const PROJECTS = {
         ],
       },
     ],
+
     imageGroups: [
       { images: [antara1, antara7], columns: 2 },
       { images: [antara3, antara4, antara5], columns: 3 },
@@ -351,6 +279,7 @@ const PROJECTS = {
     hero: club71,
     serviceType: "Commercial Interior",
     features: "Industrial Aesthetic, Dynamic Lighting, Wellness Spaces",
+
     detailSections: [
       {
         heading: "Premium Fitness Club",
@@ -361,6 +290,7 @@ const PROJECTS = {
           "Every area is planned to maximize functionality, comfort, and visual appeal, delivering a motivating atmosphere that supports fitness, recovery, and social interaction.",
         ],
       },
+
       {
         heading: "CONCEPT",
         paragraphs: [
@@ -370,6 +300,7 @@ const PROJECTS = {
         ],
       },
     ],
+
     imageGroups: [
       { images: [club71, club77], columns: 2 },
       { images: [club73, club74, club75], columns: 3 },
@@ -386,6 +317,10 @@ export default function PortfolioDetailPage() {
 
   const project = PROJECTS[id] ?? {};
 
+  /*
+   * Villa 43 (8) and Villa 21 (9) have been removed.
+   * The remaining project IDs are used for Prev/Next navigation.
+   */
   const ids = Object.keys(PROJECTS).sort(
     (a, b) => Number(a) - Number(b)
   );
@@ -422,7 +357,7 @@ export default function PortfolioDetailPage() {
     smoothTop();
   };
 
-  // Keep projects 5, 6 and 7 under UPCOMING PROJECTS
+  // Projects 5, 6 and 7 remain under UPCOMING PROJECTS
   const isUpcomingProject = ["5", "6", "7"].includes(id);
 
   const headerTitle = isUpcomingProject
