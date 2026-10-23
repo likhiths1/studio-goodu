@@ -1,5 +1,7 @@
+
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+
 import HeroSection from "../components/HeroSection";
 import OurProcess from "../components/OurProcess";
 import PricingBannerSection from "../components/PricingBannerSection";
@@ -12,63 +14,182 @@ import PricingTable from "../components/PricingTable";
 import BirdNestAnimation from '../components/BirdNestAnimation';
 import OurWorks from "../components/OurWorks";
 import StoriesSection from "../components/StoriesSection";
+import promoimage from "../assets/images/herro/dashboard_banner.jpeg";
 
 export default function Home() {
   const [showLoader, setShowLoader] = useState(true);
+  const [showPromotion, setShowPromotion] = useState(false);
 
+  // Hide loader when animation completes
   const handleLoaderComplete = () => {
-    setTimeout(() => setShowLoader(false), 500); // Small delay for smooth transition
+    setTimeout(() => setShowLoader(false), 500);
   };
 
-  // Auto-hide loader after 5 seconds as fallback
+  // Fallback: hide loader after 5 seconds
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowLoader(false);
     }, 5000);
-    
+
     return () => clearTimeout(timer);
   }, []);
 
+  // Show promotion after loader disappears
+  useEffect(() => {
+    if (!showLoader) {
+      const timer = setTimeout(() => {
+        setShowPromotion(true);
+      }, 400);
+
+      return () => clearTimeout(timer);
+    }
+  }, [showLoader]);
+
+  // Disable background scrolling and close with Escape
+  useEffect(() => {
+    if (!showPromotion) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    const handleEscape = (event) => {
+      if (event.key === 'Escape') {
+        setShowPromotion(false);
+      }
+    };
+
+    window.addEventListener('keydown', handleEscape);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', handleEscape);
+    };
+  }, [showPromotion]);
+
   return (
     <>
+      {/* Bird Nest Loader */}
       <AnimatePresence>
         {showLoader && (
           <motion.div
             initial={{ opacity: 1 }}
             exit={{ opacity: 0, y: -100 }}
-            transition={{ duration: 0.8, ease: "easeInOut" }}
+            transition={{
+              duration: 0.8,
+              ease: "easeInOut"
+            }}
             className="fixed inset-0 z-50 bg-white"
             data-bird-loader="true"
           >
-            <BirdNestAnimation onComplete={handleLoaderComplete} />
+            <BirdNestAnimation
+              onComplete={handleLoaderComplete}
+            />
           </motion.div>
         )}
       </AnimatePresence>
-      
+
+      {/* Promotional Image Popup */}
+      <AnimatePresence>
+        {showPromotion && (
+          <motion.div
+            className="fixed inset-0 z-[60] flex items-center justify-center bg-black/75 p-3 sm:p-5 md:p-8"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.3 }}
+            onClick={() => setShowPromotion(false)}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Promotional offer"
+          >
+            <motion.div
+              className="relative w-fit max-w-full overflow-hidden border-2 border-black shadow-[0_25px_80px_rgba(0,0,0,0.8)]"
+              style={{
+                maxHeight: 'calc(100dvh - 24px)'
+              }}
+              initial={{
+                opacity: 0,
+                scale: 0.92,
+                y: 20
+              }}
+              animate={{
+                opacity: 1,
+                scale: 1,
+                y: 0
+              }}
+              exit={{
+                opacity: 0,
+                scale: 0.96
+              }}
+              transition={{
+                duration: 0.35,
+                ease: "easeOut"
+              }}
+              onClick={(event) => event.stopPropagation()}
+            >
+              {/* Close Button */}
+              <button
+                type="button"
+                onClick={() => setShowPromotion(false)}
+                className="absolute right-2 top-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/70 text-2xl leading-none text-white shadow-lg transition hover:bg-black focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                aria-label="Close promotion"
+              >
+                &times;
+              </button>
+
+              {/* Promotion Image: Replace path with your image */}
+              <img
+                src={promoimage}
+                alt="Special promotional offer"
+                className="block h-auto w-auto max-h-[calc(100dvh-28px)] max-w-full object-cover"
+              />
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Main Page Content */}
       <motion.div
-        initial={{ opacity: 1, y: 100 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, delay: showLoader ? 0 : 0.5, ease: "easeOut" }}
+        initial={{
+          opacity: 1,
+          y: 100
+        }}
+        animate={{
+          opacity: 1,
+          y: 0
+        }}
+        transition={{
+          duration: 1,
+          delay: showLoader ? 0 : 0.5,
+          ease: "easeOut"
+        }}
         className="w-full"
       >
         <HeroSection>
-          <motion.div 
-            className="w-full relative z-10 bg-[#FFF6ED] pt-16 md:pt-24 pb-0 overflow-visible"
-            initial={{ opacity: 0, y: 50 }}
-            whileInView={{ 
-              opacity: 1, 
+          <motion.div
+            className="relative z-10 w-full overflow-visible bg-[#FFF6ED] pt-16 pb-0 md:pt-24"
+            initial={{
+              opacity: 0,
+              y: 50
+            }}
+            whileInView={{
+              opacity: 1,
               y: 0,
-              transition: { 
+              transition: {
                 duration: 1,
                 ease: [0.16, 0.77, 0.47, 0.97]
               }
             }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{
+              once: true,
+              margin: "-100px"
+            }}
           >
-            <div className="max-w-[90rem] mx-auto px-4 sm:px-8 md:px-14">
+            <div className="mx-auto max-w-[90rem] px-4 sm:px-8 md:px-14">
             </div>
           </motion.div>
         </HeroSection>
+
         <OurProcess />
         <OurWorks />
         <StoriesSection />
