@@ -19,6 +19,7 @@ import promoimage from "../assets/images/herro/dashboard_banner.jpeg";
 export default function Home() {
   const [showLoader, setShowLoader] = useState(true);
   const [showPromotion, setShowPromotion] = useState(false);
+  const [hasTriggeredPromotion, setHasTriggeredPromotion] = useState(false);
 
   // Hide loader when animation completes
   const handleLoaderComplete = () => {
@@ -34,16 +35,21 @@ export default function Home() {
     return () => clearTimeout(timer);
   }, []);
 
-  // Show promotion after loader disappears
+  // Show promotion only after user scrolls 300px
   useEffect(() => {
-    if (!showLoader) {
-      const timer = setTimeout(() => {
+    const handleScroll = () => {
+      if (window.scrollY >= 300 && !hasTriggeredPromotion) {
         setShowPromotion(true);
-      }, 400);
+        setHasTriggeredPromotion(true);
+      }
+    };
 
-      return () => clearTimeout(timer);
-    }
-  }, [showLoader]);
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [hasTriggeredPromotion]);
 
   // Disable background scrolling and close with Escape
   useEffect(() => {
@@ -103,9 +109,9 @@ export default function Home() {
             aria-label="Promotional offer"
           >
             <motion.div
-              className="relative w-fit max-w-full overflow-hidden border-2 border-black shadow-[0_25px_80px_rgba(0,0,0,0.8)]"
+              className="relative w-fit max-w-[90vw] overflow-hidden border-2 border-black shadow-[0_25px_80px_rgba(0,0,0,0.8)]"
               style={{
-                maxHeight: 'calc(100dvh - 24px)'
+                maxHeight: '75dvh'
               }}
               initial={{
                 opacity: 0,
@@ -137,11 +143,11 @@ export default function Home() {
                 &times;
               </button>
 
-              {/* Promotion Image: Replace path with your image */}
+              {/* Promotion Image */}
               <img
                 src={promoimage}
                 alt="Special promotional offer"
-                className="block h-auto w-auto max-h-[calc(100dvh-28px)] max-w-full object-cover"
+                className="block h-auto w-auto max-h-[75dvh] max-w-[90vw] object-contain"
               />
             </motion.div>
           </motion.div>
