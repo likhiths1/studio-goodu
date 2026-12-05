@@ -1,6 +1,6 @@
-import Person1 from "../assets/images/team/mahesh-babu.png";
+import Person1 from "../assets/images/team/mahesh-babu.jpeg";
 import Person2 from "../assets/images/team/rishab-mahesh.jpg";
-import Person3 from "../assets/images/team/sakshi-sum.jpg";
+import Person3 from "../assets/images/team/unnati-nayak.jpeg";
 import Person4 from "../assets/images/team/prapthi-prasad.jpg";
 import Person5 from "../assets/images/team/paula.jpg";
 import Person6 from "../assets/images/team/nikitha-kolar.jpg";
@@ -24,8 +24,8 @@ const TEAM = [
   },
   {
     img: Person3,
-    name: "Sakshi Summariya",
-    role: "Moodboard Magician",
+    name: "Unnathi Nayak",
+    role: "Intern Architect",
   },
   {
     img: Person4,
